@@ -23,7 +23,6 @@ Generating accurate human faces from text descriptions has high-impact applicati
 * **GUI:** Tkinter
 
 ## Screenshots / Demo
-*(Upload your unzipped screenshots into an `assets/` folder and update the filenames below, or paste your video link here)*
 https://github.com/user-attachments/assets/3c357513-4ace-492b-94aa-c5ed35924a42
 
 | Application Interface | Generated Face Output |
